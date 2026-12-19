@@ -21,7 +21,7 @@ Zahl nennt ihr Messdatum.
 
 **UDiSCo:** 19 von 22 realen Testkorpora kleiner als ein lzma-Bündel, 21 von 22 kleiner als bz2, 22 von 22 Rundreisen
 bitgleich mit unabhängigem Zweit-Decoder, bester Gewinn +49,1 % gegen lzma (alle 05.11.2026); BF16-Gewichte im Profil
-lesezeit 66,9 % der Rohgröße bei 1.020 MB/s mit 8 Fäden (25.11.2026). Werkzeug 1.42.9 vom 10.12.2026.
+lesezeit 66,9 % der Rohgröße bei 1.020 MB/s mit 8 Fäden (25.11.2026). Werkzeug 1.43.13 vom 19.12.2026.
 
 **KAIZEN:** SDK 0.4.0 vom 07.12.2026, Apache-2.0, ohne Abhängigkeiten außer der Python-Standardbibliothek; Ziele Python,
 C99 und JavaScript mit 98 von 98 Befehlen gleich der VM (Stand 07.12.2026).

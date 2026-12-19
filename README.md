@@ -3,7 +3,7 @@
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
 
 [![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de)
-[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.42.9-2563eb)](https://threadcore.de/udisco/)
+[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.43.13-2563eb)](https://threadcore.de/udisco/)
 [![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.4.0-0f766e)](https://threadcore.de/kaizen/)
 [![Location](https://img.shields.io/badge/based_in-Germany-4b5563)](https://threadcore.de)
 
@@ -38,7 +38,7 @@ Unpacking needs no learned model, only the recipe and the codec.
 - best gain against lzma: **+49.1 %** on structured NDJSON telemetry (05.11.2026)
 - BF16 model weights with the read-time profile: **66.9 %** of raw size, read at **1,020 MB/s** with 8 threads, bit-identical (25.11.2026)
 
-Current tool version 1.42.9, released 10.12.2026. Download: <https://threadcore.de/udisco/>
+Current tool version 1.43.13, released 19.12.2026. Download: <https://threadcore.de/udisco/>
 
 ### KAIZEN: a programming language for machines
 
@@ -85,7 +85,7 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 ## Status and roadmap
 
 **Available today**
-- UDiSCo tool 1.42.9 for Windows and Linux (released 10.12.2026)
+- UDiSCo tool 1.43.13 for Windows and Linux (released 19.12.2026)
 - KAIZEN SDK 0.4.0 (released 07.12.2026)
 - Browser games in the ThreadCore Arcade
 
