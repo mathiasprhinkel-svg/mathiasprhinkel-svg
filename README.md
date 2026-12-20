@@ -2,8 +2,9 @@
 
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
 
-[![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de)
-[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.43.13-2563eb)](https://threadcore.de/udisco/)
+[![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de) <!-- werte:marke -->
+[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.46.0-2563eb)](https://threadcore.de/udisco/)
+[![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.3.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
 [![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.4.0-0f766e)](https://threadcore.de/kaizen/)
 [![Location](https://img.shields.io/badge/based_in-Germany-4b5563)](https://threadcore.de)
 
@@ -14,6 +15,12 @@ our numbers say when they were measured.
 
 *German version: [README.de.md](README.de.md)*
 
+<!-- werte:kopf -->
+[![UDiSCo 1.46.0: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
+
+[![UDS7 Model Loader 0.3.0: local AI, optimised inference](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
+<!-- /werte:kopf -->
+
 ---
 
 ## Projects
@@ -22,7 +29,7 @@ our numbers say when they were measured.
 |---|---|---|
 | **UDiSCo** | Lossless, structure-aware compression with the UDS7 file format | **released**, tool for Windows and Linux |
 | **KAIZEN** | Programming language for machines: programs as KIZ bitcode, checked on a reference VM, translated to the target | **released**, SDK under Apache-2.0 |
-| **uds7-model-loader** | Converts language models losslessly to UDS7 and runs them straight from the archives | in development, not yet released |
+| **uds7-model-loader** | Converts language models losslessly to UDS7 and runs them straight from the archives | **released** under Apache-2.0 |
 | **ZENITH / Kai ZENITH** | Local, owner-controlled system with an auditable capability ledger; home of the digital entity Kai ZENITH | in development, not yet released |
 | **Arcade** | Browser games built with our own tool chain (InfernoRally, Terp Reactor Defense Protocol, BudCatcher BudStorm Drop Control) | **playable** at threadcore.de/arcade/ |
 
@@ -37,8 +44,12 @@ Unpacking needs no learned model, only the recipe and the codec.
 - **22 of 22** round trips bit-exact, checked by hash and by an independently written second decoder (05.11.2026)
 - best gain against lzma: **+49.1 %** on structured NDJSON telemetry (05.11.2026)
 - BF16 model weights with the read-time profile: **66.9 %** of raw size, read at **1,020 MB/s** with 8 threads, bit-identical (25.11.2026)
+<!-- werte:udisco -->
+- on a mixed everyday sample **31 %** smaller than ZIP and **16 %** smaller than xz / 7-Zip (UDS7 1.42.1 (09.12.2026))
+- **5× 1st place of 32** and **2× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.43.11; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
 
-Current tool version 1.43.13, released 19.12.2026. Download: <https://threadcore.de/udisco/>
+Current tool version 1.46.0, released 20.12.2026. Download: <https://threadcore.de/udisco/>
+<!-- /werte:udisco -->
 
 ### KAIZEN: a programming language for machines
 
@@ -51,13 +62,18 @@ target; human-readable source appears only in that last step.
 
 SDK and documentation: <https://threadcore.de/kaizen/>
 
-### uds7-model-loader *(in development, not yet released)*
+### uds7-model-loader
 
 Stores the weights of a language model losslessly in UDS7 and loads them per layer and per expert, with RAM and GPU
 memory limits. Measured on one RTX 5060 Ti 16 GB:
 
 - an MoE language model with 35,951,822,704 parameters (BF16) converted into **49 archives (47.73 GB)**, independent round trip **bit-identical**, output logits bit-identical to the source (09.12.2026)
-- run through our native ggml host from UDS7, without a GGUF file: **97.34 vs. 87.82** and **98.20 vs. 88.35** tokens/s against Ollama on the same quantisation, i.e. **110.8 % / 111.1 %** (warm, both run orders, 10.12.2026)
+<!-- werte:lader -->
+- **Qwen3.8-27B** Q4_K_M from UDS7 against Ollama, both with MTP speculation: **86.5 % / 84.8 %** faster (both run orders)
+- **Qwen4-35B-A3B** Q4_K_M with ring buffer: **86.32 tokens/s** (median of both orders) with about 2,417 MiB RAM and 15,580 MiB VRAM
+
+Version 0.3.0, measured 19.12.2026 on one RTX 5060 Ti 16 GB. Single measurements, no promise for other systems. Repository: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
+<!-- /werte:lader -->
 
 While building it we reported an upstream issue to llama.cpp:
 [ggml-org/llama.cpp#34332](https://github.com/ggml-org/llama.cpp/issues/34332).
@@ -85,12 +101,14 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 ## Status and roadmap
 
 **Available today**
-- UDiSCo tool 1.43.13 for Windows and Linux (released 19.12.2026)
+<!-- werte:stand -->
+- UDiSCo tool 1.46.0 for Windows and Linux (released 20.12.2026)
+- uds7-model-loader 0.3.0 under Apache-2.0 (measured on Windows with CUDA)
+<!-- /werte:stand -->
 - KAIZEN SDK 0.4.0 (released 07.12.2026)
 - Browser games in the ThreadCore Arcade
 
 **In development (not yet released)**
-- uds7-model-loader: first public release planned under Apache-2.0; Linux runs are not yet verified
 - ZENITH and Kai ZENITH
 
 **Planned**
@@ -110,6 +128,7 @@ technology or talk about investment, please get in touch through the contact on 
 
 - Website: <https://threadcore.de>
 - UDiSCo download: <https://threadcore.de/udisco/>
+- uds7-model-loader: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
 - KAIZEN SDK: <https://threadcore.de/kaizen/>
 - Arcade: <https://threadcore.de/arcade/> · [InfernoRally](https://threadcore.de/arcade/irally/) · [Terp Reactor Defense Protocol](https://threadcore.de/arcade/trdp/) · [BudCatcher BudStorm Drop Control](https://threadcore.de/arcade/bcbsdc/)
 - Upstream contribution: [llama.cpp issue #34332](https://github.com/ggml-org/llama.cpp/issues/34332)
