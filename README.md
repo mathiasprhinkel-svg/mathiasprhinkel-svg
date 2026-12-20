@@ -5,7 +5,7 @@
 [![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de) <!-- werte:marke -->
 [![UDiSCo](https://img.shields.io/badge/UDiSCo-1.46.0-2563eb)](https://threadcore.de/udisco/)
 [![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.3.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
-[![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.4.0-0f766e)](https://threadcore.de/kaizen/)
+[![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.5.2-0f766e)](https://threadcore.de/kaizen/)
 [![Location](https://img.shields.io/badge/based_in-Germany-4b5563)](https://threadcore.de)
 
 I am the CEO of **ThreadCore** in Germany. ThreadCore builds local, verifiable software:
