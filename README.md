@@ -3,9 +3,11 @@
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
 
 [![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de) <!-- werte:marke -->
-[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.46.0-2563eb)](https://threadcore.de/udisco/)
+[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.46.5-2563eb)](https://threadcore.de/udisco/)
 [![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.3.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
-[![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.5.2-0f766e)](https://threadcore.de/kaizen/)
+<!-- werte:sdkbadge -->
+[![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.6.0-0f766e)](https://threadcore.de/kaizen/)
+<!-- /werte:sdkbadge -->
 [![Location](https://img.shields.io/badge/based_in-Germany-4b5563)](https://threadcore.de)
 
 I am the CEO of **ThreadCore** in Germany. ThreadCore builds local, verifiable software:
@@ -16,7 +18,7 @@ our numbers say when they were measured.
 *German version: [README.de.md](README.de.md)*
 
 <!-- werte:kopf -->
-[![UDiSCo 1.46.0: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
+[![UDiSCo 1.46.5: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
 
 [![UDS7 Model Loader 0.3.0: local AI, optimised inference](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
@@ -48,7 +50,7 @@ Unpacking needs no learned model, only the recipe and the codec.
 - on a mixed everyday sample **31 %** smaller than ZIP and **16 %** smaller than xz / 7-Zip (UDS7 1.42.1 (09.12.2026))
 - **5× 1st place of 32** and **2× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.43.11; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
 
-Current tool version 1.46.0, released 20.12.2026. Download: <https://threadcore.de/udisco/>
+Current tool version 1.46.5, released 23.12.2026. Download: <https://threadcore.de/udisco/>
 <!-- /werte:udisco -->
 
 ### KAIZEN: a programming language for machines
@@ -56,7 +58,9 @@ Current tool version 1.46.0, released 20.12.2026. Download: <https://threadcore.
 A KAIZEN program exists as KIZ bitcode first. It is verified on the reference VM and only then translated into a
 target; human-readable source appears only in that last step.
 
-- SDK **0.4.0**, released 07.12.2026, Apache-2.0, Python 3.11+, **no dependencies** beyond the standard library
+<!-- werte:sdk -->
+- SDK **0.6.0**, released 21.12.2026, Apache-2.0, Python 3.11+, **no dependencies** beyond the standard library
+<!-- /werte:sdk -->
 - targets Python, C99 and JavaScript: **98 of 98** instructions, results equal to the VM including edge values (status 07.12.2026)
 - Arduino target: 98 of 98 instructions translated and compile-checked; a run on a board is not yet verified
 
@@ -102,10 +106,12 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 
 **Available today**
 <!-- werte:stand -->
-- UDiSCo tool 1.46.0 for Windows and Linux (released 20.12.2026)
+- UDiSCo tool 1.46.5 for Windows and Linux (released 23.12.2026)
 - uds7-model-loader 0.3.0 under Apache-2.0 (measured on Windows with CUDA)
 <!-- /werte:stand -->
-- KAIZEN SDK 0.4.0 (released 07.12.2026)
+<!-- werte:sdkstand -->
+- KAIZEN SDK 0.6.0 (released 21.12.2026)
+<!-- /werte:sdkstand -->
 - Browser games in the ThreadCore Arcade
 
 **In development (not yet released)**

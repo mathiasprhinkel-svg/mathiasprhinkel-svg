@@ -10,7 +10,7 @@ Zahl nennt ihr Messdatum.
 *English version: [README.md](README.md)*
 
 <!-- werte:kopf -->
-[![UDiSCo 1.46.0: UDS7 gegen die bekanntesten Packer, Plätze der inoffiziellen Weltrangliste](assets/udisco-de.jpg)](https://threadcore.de/udisco/)
+[![UDiSCo 1.46.5: UDS7 gegen die bekanntesten Packer, Plätze der inoffiziellen Weltrangliste](assets/udisco-de.jpg)](https://threadcore.de/udisco/)
 
 [![UDS7 Model Loader 0.3.0: mehr Leistung aus vorhandener Hardware](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
@@ -30,10 +30,12 @@ bitgleich mit unabhängigem Zweit-Decoder, bester Gewinn +49,1 % gegen lzma (all
 lesezeit 66,9 % der Rohgröße bei 1.020 MB/s mit 8 Fäden (25.11.2026).
 
 <!-- werte:udisco -->
-Auf gemischten Alltagsdaten **31 %** kleiner als ZIP und **16 %** kleiner als xz / 7-Zip (UDS7 1.42.1 (09.12.2026)); **5× Platz 1 von 32** und **2× Platz 1–2** in unserer inoffiziellen Rangliste gegen veröffentlichte Korpusergebnisse (UDiSCo 1.43.11; [alle Plätze, auch die schwächeren](https://threadcore.de/udisco/#korpusvergleich)). Werkzeug 1.46.0 vom 20.12.2026.
+Auf gemischten Alltagsdaten **31 %** kleiner als ZIP und **16 %** kleiner als xz / 7-Zip (UDS7 1.42.1 (09.12.2026)); **5× Platz 1 von 32** und **2× Platz 1–2** in unserer inoffiziellen Rangliste gegen veröffentlichte Korpusergebnisse (UDiSCo 1.43.11; [alle Plätze, auch die schwächeren](https://threadcore.de/udisco/#korpusvergleich)). Werkzeug 1.46.5 vom 23.12.2026.
 <!-- /werte:udisco -->
 
-**KAIZEN:** SDK 0.4.0 vom 07.12.2026, Apache-2.0, ohne Abhängigkeiten außer der Python-Standardbibliothek; Ziele Python,
+<!-- werte:sdk -->
+**KAIZEN:** SDK 0.6.0 vom 21.12.2026, Apache-2.0, ohne Abhängigkeiten außer der Python-Standardbibliothek; Ziele Python,
+<!-- /werte:sdk -->
 C99 und JavaScript mit 98 von 98 Befehlen gleich der VM (Stand 07.12.2026).
 
 **uds7-model-loader:** ein MoE-Sprachmodell mit 35.951.822.704 Parametern (BF16) in 49 Archiven (47,73 GB), Rundreise
