@@ -47,8 +47,8 @@ Unpacking needs no learned model, only the recipe and the codec.
 - best gain against lzma: **+49.1 %** on structured NDJSON telemetry (05.11.2026)
 - BF16 model weights with the read-time profile: **66.9 %** of raw size, read at **1,020 MB/s** with 8 threads, bit-identical (25.11.2026)
 <!-- werte:udisco -->
-- on a mixed everyday sample **31 %** smaller than ZIP and **16 %** smaller than xz / 7-Zip (UDS7 1.42.1 (09.12.2026))
-- **5× 1st place of 32** and **2× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.43.11; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
+- on a mixed everyday sample **34 %** smaller than ZIP and **20 %** smaller than xz / 7-Zip (UDS7 1.46.5 (23.12.2026))
+- **5× 1st place of 32** and **2× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.46.5; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
 
 Current tool version 1.46.5, released 23.12.2026. Download: <https://threadcore.de/udisco/>
 <!-- /werte:udisco -->
