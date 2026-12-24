@@ -1,3 +1,7 @@
+> **Artikel:** [Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)  
+> Gastbeitrag auf BuildForPeople (englisch, 24.12.2026) von Mathias P.R. Hinkel, Entwickler von UDiSCo: was verlustfreie Kompression von
+> Modellgewichten wirklich spart und wie man eine Kopie Byte für Byte prüft. Die Messwerte sind eigene Messungen von ThreadCore.
+
 # Mathias P.R. Hinkel · ThreadCore
 
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
@@ -49,11 +53,6 @@ Dabei an llama.cpp gemeldet: [Issue #34332](https://github.com/ggml-org/llama.cp
 
 **ZENITH (in Entwicklung):** 2.029 freigegebene Fähigkeits-IDs im hash-verketteten Ledger, Kettenprüfung PASS
 (gezählt 11.12.2026); 0 Importe von Telemetrie-, Analytics- oder Cloud-Modell-SDKs im Kern (Quelltextsuche 11.12.2026).
-
-## Artikel
-
-- **[Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)** (Gastbeitrag auf BuildForPeople, englisch, 24.12.2026): was verlustfreie Kompression von Modellgewichten wirklich spart,
-  was beim Quantisieren verloren geht und wie man eine Kopie Byte für Byte prüft. Die Messwerte sind eigene Messungen von ThreadCore.
 
 ## Unterstützen oder investieren
 

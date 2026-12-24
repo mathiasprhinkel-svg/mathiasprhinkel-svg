@@ -1,3 +1,7 @@
+> **Article:** [Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)  
+> Guest post on BuildForPeople (24 December 2026) by Mathias P.R. Hinkel, developer of UDiSCo: what lossless compression of model weights
+> really saves, and how to check a copy byte by byte. The benchmark figures are ThreadCore's own measurements.
+
 # Mathias P.R. Hinkel · ThreadCore
 
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
@@ -121,13 +125,6 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 - a public, reproducible UDiSCo benchmark (today 22 corpora, measured internally)
 - independent repetition of our measurements by third parties
 - runs of the KAIZEN Arduino and CUDA targets on real hardware
-
----
-
-## Articles
-
-- **[Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)** (guest post on BuildForPeople, 24 December 2026): what lossless compression of model weights really saves,
-  what quantization gives up, and how to check a copy byte by byte. The benchmark figures are ThreadCore's own measurements.
 
 ---
 
