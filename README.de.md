@@ -10,9 +10,9 @@ Zahl nennt ihr Messdatum.
 *English version: [README.md](README.md)*
 
 <!-- werte:kopf -->
-[![UDiSCo 1.46.5: UDS7 gegen die bekanntesten Packer, Plätze der inoffiziellen Weltrangliste](assets/udisco-de.jpg)](https://threadcore.de/udisco/)
+[![UDiSCo 1.46.6: UDS7 gegen die bekanntesten Packer, Plätze der inoffiziellen Weltrangliste](assets/udisco-de.jpg)](https://threadcore.de/udisco/)
 
-[![UDS7 Model Loader 0.3.0: mehr Leistung aus vorhandener Hardware](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
+[![UDS7 Model Loader 0.4.0: mehr Leistung aus vorhandener Hardware](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
 
 ## Projekte
@@ -30,11 +30,11 @@ bitgleich mit unabhängigem Zweit-Decoder, bester Gewinn +49,1 % gegen lzma (all
 lesezeit 66,9 % der Rohgröße bei 1.020 MB/s mit 8 Fäden (25.11.2026).
 
 <!-- werte:udisco -->
-Auf gemischten Alltagsdaten **34 %** kleiner als ZIP und **20 %** kleiner als xz / 7-Zip (UDS7 1.46.5 (23.12.2026)); **5× Platz 1 von 32** und **2× Platz 1–2** in unserer inoffiziellen Rangliste gegen veröffentlichte Korpusergebnisse (UDiSCo 1.46.5; [alle Plätze, auch die schwächeren](https://threadcore.de/udisco/#korpusvergleich)). Werkzeug 1.46.5 vom 23.12.2026.
+Auf gemischten Alltagsdaten **34 %** kleiner als ZIP und **20 %** kleiner als xz / 7-Zip (UDS7 1.46.5 (23.12.2026)); **5× Platz 1 von 32** und **2× Platz 1–2** in unserer inoffiziellen Rangliste gegen veröffentlichte Korpusergebnisse (UDiSCo 1.46.5; [alle Plätze, auch die schwächeren](https://threadcore.de/udisco/#korpusvergleich)). Werkzeug 1.46.6 vom 24.12.2026.
 <!-- /werte:udisco -->
 
 <!-- werte:sdk -->
-**KAIZEN:** SDK 0.6.0 vom 21.12.2026, Apache-2.0, ohne Abhängigkeiten außer der Python-Standardbibliothek; Ziele Python,
+**KAIZEN:** SDK 0.7.0 vom 23.12.2026, Apache-2.0, ohne Abhängigkeiten außer der Python-Standardbibliothek; Ziele Python,
 <!-- /werte:sdk -->
 C99 und JavaScript mit 98 von 98 Befehlen gleich der VM (Stand 07.12.2026).
 
@@ -42,7 +42,7 @@ C99 und JavaScript mit 98 von 98 Befehlen gleich der VM (Stand 07.12.2026).
 bitgleich (09.12.2026).
 
 <!-- werte:lader -->
-**Qwen3.8-27B** Q4_K_M aus UDS7 gegen Ollama, beide mit MTP-Spekulation: **86,5 % / 84,8 %** schneller (beide Reihenfolgen). **Qwen4-35B-A3B** Q4_K_M mit Ringpuffer: **86,32 Token/s** (Median beider Reihenfolgen) bei rund 2.417 MiB RAM und 15.580 MiB VRAM. Fassung 0.3.0, gemessen am 19.12.2026 auf einer RTX 5060 Ti 16 GB; Einzelmessungen, keine Zusage für andere Systeme. [Repository](https://github.com/mathiasprhinkel-svg/uds7-model-loader).
+**Qwen3.8-27B** Q4_K_M aus UDS7 gegen Ollama, beide mit MTP-Spekulation: **81,1 % / 80,6 %** schneller (beide Reihenfolgen). **Qwen4-35B-A3B** Q4_K_M mit Ringpuffer: **87,75 Token/s** (Median beider Reihenfolgen) bei rund 2.425 MiB RAM und 15.908 MiB VRAM. Fassung 0.4.0, gemessen am 24.12.2026 auf einer RTX 5060 Ti 16 GB; Einzelmessungen, keine Zusage für andere Systeme. [Repository](https://github.com/mathiasprhinkel-svg/uds7-model-loader).
 <!-- /werte:lader -->
 
 Dabei an llama.cpp gemeldet: [Issue #34332](https://github.com/ggml-org/llama.cpp/issues/34332).

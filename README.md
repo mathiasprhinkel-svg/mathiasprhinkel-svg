@@ -3,10 +3,10 @@
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
 
 [![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de) <!-- werte:marke -->
-[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.46.5-2563eb)](https://threadcore.de/udisco/)
-[![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.3.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
+[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.46.6-2563eb)](https://threadcore.de/udisco/)
+[![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.4.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
 <!-- werte:sdkbadge -->
-[![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.6.0-0f766e)](https://threadcore.de/kaizen/)
+[![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.7.0-0f766e)](https://threadcore.de/kaizen/)
 <!-- /werte:sdkbadge -->
 [![Location](https://img.shields.io/badge/based_in-Germany-4b5563)](https://threadcore.de)
 
@@ -18,9 +18,9 @@ our numbers say when they were measured.
 *German version: [README.de.md](README.de.md)*
 
 <!-- werte:kopf -->
-[![UDiSCo 1.46.5: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
+[![UDiSCo 1.46.6: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
 
-[![UDS7 Model Loader 0.3.0: local AI, optimised inference](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
+[![UDS7 Model Loader 0.4.0: local AI, optimised inference](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
 
 ---
@@ -50,7 +50,7 @@ Unpacking needs no learned model, only the recipe and the codec.
 - on a mixed everyday sample **34 %** smaller than ZIP and **20 %** smaller than xz / 7-Zip (UDS7 1.46.5 (23.12.2026))
 - **5× 1st place of 32** and **2× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.46.5; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
 
-Current tool version 1.46.5, released 23.12.2026. Download: <https://threadcore.de/udisco/>
+Current tool version 1.46.6, released 24.12.2026. Download: <https://threadcore.de/udisco/>
 <!-- /werte:udisco -->
 
 ### KAIZEN: a programming language for machines
@@ -59,7 +59,7 @@ A KAIZEN program exists as KIZ bitcode first. It is verified on the reference VM
 target; human-readable source appears only in that last step.
 
 <!-- werte:sdk -->
-- SDK **0.6.0**, released 21.12.2026, Apache-2.0, Python 3.11+, **no dependencies** beyond the standard library
+- SDK **0.7.0**, released 23.12.2026, Apache-2.0, Python 3.11+, **no dependencies** beyond the standard library
 <!-- /werte:sdk -->
 - targets Python, C99 and JavaScript: **98 of 98** instructions, results equal to the VM including edge values (status 07.12.2026)
 - Arduino target: 98 of 98 instructions translated and compile-checked; a run on a board is not yet verified
@@ -73,10 +73,10 @@ memory limits. Measured on one RTX 5060 Ti 16 GB:
 
 - an MoE language model with 35,951,822,704 parameters (BF16) converted into **49 archives (47.73 GB)**, independent round trip **bit-identical**, output logits bit-identical to the source (09.12.2026)
 <!-- werte:lader -->
-- **Qwen3.8-27B** Q4_K_M from UDS7 against Ollama, both with MTP speculation: **86.5 % / 84.8 %** faster (both run orders)
-- **Qwen4-35B-A3B** Q4_K_M with ring buffer: **86.32 tokens/s** (median of both orders) with about 2,417 MiB RAM and 15,580 MiB VRAM
+- **Qwen3.8-27B** Q4_K_M from UDS7 against Ollama, both with MTP speculation: **81.1 % / 80.6 %** faster (both run orders)
+- **Qwen4-35B-A3B** Q4_K_M with ring buffer: **87.75 tokens/s** (median of both orders) with about 2,425 MiB RAM and 15,908 MiB VRAM
 
-Version 0.3.0, measured 19.12.2026 on one RTX 5060 Ti 16 GB. Single measurements, no promise for other systems. Repository: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
+Version 0.4.0, measured 24.12.2026 on one RTX 5060 Ti 16 GB. Single measurements, no promise for other systems. Repository: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
 <!-- /werte:lader -->
 
 While building it we reported an upstream issue to llama.cpp:
@@ -106,11 +106,11 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 
 **Available today**
 <!-- werte:stand -->
-- UDiSCo tool 1.46.5 for Windows and Linux (released 23.12.2026)
-- uds7-model-loader 0.3.0 under Apache-2.0 (measured on Windows with CUDA)
+- UDiSCo tool 1.46.6 for Windows and Linux (released 24.12.2026)
+- uds7-model-loader 0.4.0 under Apache-2.0 (measured on Windows with CUDA)
 <!-- /werte:stand -->
 <!-- werte:sdkstand -->
-- KAIZEN SDK 0.6.0 (released 21.12.2026)
+- KAIZEN SDK 0.7.0 (released 23.12.2026)
 <!-- /werte:sdkstand -->
 - Browser games in the ThreadCore Arcade
 
