@@ -124,6 +124,13 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 
 ---
 
+## Articles
+
+- **[Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)** (guest post on BuildForPeople, 24 December 2026): what lossless compression of model weights really saves,
+  what quantization gives up, and how to check a copy byte by byte. The benchmark figures are ThreadCore's own measurements.
+
+---
+
 ## Support or invest
 
 If you want to support the work, sponsor development, evaluate the
