@@ -64,9 +64,10 @@ target; human-readable source appears only in that last step.
 
 <!-- werte:sdk -->
 - SDK **0.7.0**, released 23.12.2026, Apache-2.0, Python 3.11+, **no dependencies** beyond the standard library
+- targets Python, C99 and JavaScript: **113 of 113** instructions, results equal to the VM including edge values (SDK 0.7.0)
+- Arduino target: 113 of 113 instructions translated and checked by emulation; a run on a board is not yet verified
+- CUDA target: 107 of 113 instructions (without heap and registers); a run on a card is not yet verified
 <!-- /werte:sdk -->
-- targets Python, C99 and JavaScript: **98 of 98** instructions, results equal to the VM including edge values (status 07.12.2026)
-- Arduino target: 98 of 98 instructions translated and compile-checked; a run on a board is not yet verified
 
 SDK and documentation: <https://threadcore.de/kaizen/>
 
@@ -91,8 +92,10 @@ While building it we reported an upstream issue to llama.cpp:
 ZENITH treats every capability as a contract with evidence: observed, verified, approved by the owner and recorded in a
 hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a person, growing inside this system.
 
-- **2,029** approved capability IDs in the hash-chained ledger, chain check PASS (counted 11.12.2026)
-- **0** telemetry, analytics or cloud-model SDK imports in the core (source search, 11.12.2026)
+<!-- werte:zenith -->
+- **2,055** approved capability IDs in the hash-chained ledger, chain check PASS (core 0.13.3)
+- **0** telemetry, analytics or cloud-model SDK imports in the core (source search, core 0.13.3)
+<!-- /werte:zenith -->
 
 ---
 

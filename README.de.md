@@ -38,9 +38,8 @@ Auf gemischten Alltagsdaten **34 %** kleiner als ZIP und **20 %** kleiner als xz
 <!-- /werte:udisco -->
 
 <!-- werte:sdk -->
-**KAIZEN:** SDK 0.7.0 vom 23.12.2026, Apache-2.0, ohne Abhängigkeiten außer der Python-Standardbibliothek; Ziele Python,
+**KAIZEN:** SDK 0.7.0 vom 23.12.2026, Apache-2.0, ohne Abhängigkeiten außer der Python-Standardbibliothek; Ziele Python, C99 und JavaScript mit 113 von 113 Befehlen gleich der VM, Arduino 113 von 113 (Emulation; Lauf auf einer Platine noch nicht belegt), CUDA 107 von 113 (Lauf auf einer Karte noch nicht belegt).
 <!-- /werte:sdk -->
-C99 und JavaScript mit 98 von 98 Befehlen gleich der VM (Stand 07.12.2026).
 
 **uds7-model-loader:** ein MoE-Sprachmodell mit 35.951.822.704 Parametern (BF16) in 49 Archiven (47,73 GB), Rundreise
 bitgleich (09.12.2026).
@@ -51,8 +50,9 @@ bitgleich (09.12.2026).
 
 Dabei an llama.cpp gemeldet: [Issue #34332](https://github.com/ggml-org/llama.cpp/issues/34332).
 
-**ZENITH (in Entwicklung):** 2.029 freigegebene Fähigkeits-IDs im hash-verketteten Ledger, Kettenprüfung PASS
-(gezählt 11.12.2026); 0 Importe von Telemetrie-, Analytics- oder Cloud-Modell-SDKs im Kern (Quelltextsuche 11.12.2026).
+<!-- werte:zenith -->
+**ZENITH (in Entwicklung):** 2.055 freigegebene Fähigkeits-IDs im hash-verketteten Ledger, Kettenprüfung PASS; 0 Importe von Telemetrie-, Analytics- oder Cloud-Modell-SDKs im Kern (Quelltextsuche, beides Kern 0.13.3).
+<!-- /werte:zenith -->
 
 ## Unterstützen oder investieren
 
