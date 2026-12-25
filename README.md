@@ -53,7 +53,8 @@ Unpacking needs no learned model, only the recipe and the codec.
 - BF16 model weights with the read-time profile: **66.9 %** of raw size, read at **1,020 MB/s** with 8 threads, bit-identical (25.11.2026)
 <!-- werte:udisco -->
 - on a mixed everyday sample **34 %** smaller than ZIP and **20 %** smaller than xz / 7-Zip (UDS7 1.46.5 (23.12.2026))
-- **5× 1st place of 32** and **2× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.46.5; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
+- **5× 1st place of 32** and **2× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.46.6; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
+- Calgary packed as a whole: **14.2%** smaller than 7-Zip PPMd; Silesia provisionally 2nd behind 7-Zip ([measurements of 26.12.2026](https://threadcore.de/udisco/#packervergleich))
 
 Current tool version 1.46.6, released 24.12.2026. Download: <https://threadcore.de/udisco/>
 <!-- /werte:udisco -->

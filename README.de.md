@@ -35,7 +35,7 @@ bitgleich mit unabhängigem Zweit-Decoder, bester Gewinn +49,1 % gegen lzma (all
 lesezeit 66,9 % der Rohgröße bei 1.020 MB/s mit 8 Fäden (25.11.2026).
 
 <!-- werte:udisco -->
-Auf gemischten Alltagsdaten **34 %** kleiner als ZIP und **20 %** kleiner als xz / 7-Zip (UDS7 1.46.5 (23.12.2026)); **5× Platz 1 von 32** und **2× Platz 1–2** in unserer inoffiziellen Rangliste gegen veröffentlichte Korpusergebnisse (UDiSCo 1.46.5; [alle Plätze, auch die schwächeren](https://threadcore.de/udisco/#korpusvergleich)). Werkzeug 1.46.6 vom 24.12.2026.
+Auf gemischten Alltagsdaten **34 %** kleiner als ZIP und **20 %** kleiner als xz / 7-Zip (UDS7 1.46.5 (23.12.2026)); **5× Platz 1 von 32** und **2× Platz 1–2** in unserer inoffiziellen Rangliste gegen veröffentlichte Korpusergebnisse (UDiSCo 1.46.6; [alle Plätze, auch die schwächeren](https://threadcore.de/udisco/#korpusvergleich)). Calgary als Ganzes gepackt: **14,2 %** kleiner als 7-Zip PPMd, Silesia vorläufig Platz 2 hinter 7-Zip ([Messwerte vom 26.12.2026](https://threadcore.de/udisco/#packervergleich)). Werkzeug 1.46.6 vom 24.12.2026.
 <!-- /werte:udisco -->
 
 <!-- werte:sdk -->
