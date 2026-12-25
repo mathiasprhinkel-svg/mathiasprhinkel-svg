@@ -27,6 +27,7 @@ Zahl nennt ihr Messdatum.
 | **KAIZEN** | Programmiersprache für Maschinen: Programme als KIZ-Bitcode, geprüft auf der Referenz-VM, ins Ziel übersetzt | **veröffentlicht**, SDK unter Apache-2.0 |
 | **uds7-model-loader** | Sprachmodelle verlustfrei als UDS7 ablegen und direkt aus den Archiven rechnen | **veröffentlicht** unter Apache-2.0 |
 | **ZENITH / Kai ZENITH** | Lokales, vom Owner kontrolliertes System mit prüfbarem Fähigkeiten-Ledger; Heimat der digitalen Entität Kai ZENITH | in Entwicklung, noch nicht veröffentlicht |
+| **H2I** | Forschungsprogramm: wie sich eine laufende Inferenz bei unveränderten Gewichten beeinflussen lässt | [Forschungsprogramm](https://github.com/mathiasprhinkel-svg/h2i), noch keine Messergebnisse |
 | **Arcade** | Browserspiele mit eigener Werkzeugkette (InfernoRally, Terp Reactor Defense Protocol, BudCatcher BudStorm Drop Control) | **spielbar** unter threadcore.de/arcade/ |
 
 **UDiSCo:** 19 von 22 realen Testkorpora kleiner als ein lzma-Bündel, 21 von 22 kleiner als bz2, 22 von 22 Rundreisen
@@ -62,4 +63,4 @@ erreicht mich über den Kontakt auf der **[UDiSCo-Seite](https://threadcore.de/u
 ## Links
 
 [threadcore.de](https://threadcore.de) · [UDiSCo](https://threadcore.de/udisco/) · [KAIZEN](https://threadcore.de/kaizen/) ·
-[Arcade](https://threadcore.de/arcade/) · [llama.cpp #34332](https://github.com/ggml-org/llama.cpp/issues/34332)
+[Arcade](https://threadcore.de/arcade/) · [H2I](https://github.com/mathiasprhinkel-svg/h2i) · [llama.cpp #34332](https://github.com/ggml-org/llama.cpp/issues/34332)

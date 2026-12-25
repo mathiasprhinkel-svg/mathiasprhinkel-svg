@@ -37,6 +37,7 @@ our numbers say when they were measured.
 | **KAIZEN** | Programming language for machines: programs as KIZ bitcode, checked on a reference VM, translated to the target | **released**, SDK under Apache-2.0 |
 | **uds7-model-loader** | Converts language models losslessly to UDS7 and runs them straight from the archives | **released** under Apache-2.0 |
 | **ZENITH / Kai ZENITH** | Local, owner-controlled system with an auditable capability ledger; home of the digital entity Kai ZENITH | in development, not yet released |
+| **H2I** | Research programme: how to influence a running inference without changing the trained weights | [research programme](https://github.com/mathiasprhinkel-svg/h2i), no measurements yet |
 | **Arcade** | Browser games built with our own tool chain (InfernoRally, Terp Reactor Defense Protocol, BudCatcher BudStorm Drop Control) | **playable** at threadcore.de/arcade/ |
 
 ### UDiSCo: Universal Digital Data Structure Compiler
@@ -143,5 +144,6 @@ technology or talk about investment, please get in touch through the contact on 
 - UDiSCo download: <https://threadcore.de/udisco/>
 - uds7-model-loader: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
 - KAIZEN SDK: <https://threadcore.de/kaizen/>
+- H2I research programme: <https://github.com/mathiasprhinkel-svg/h2i>
 - Arcade: <https://threadcore.de/arcade/> · [InfernoRally](https://threadcore.de/arcade/irally/) · [Terp Reactor Defense Protocol](https://threadcore.de/arcade/trdp/) · [BudCatcher BudStorm Drop Control](https://threadcore.de/arcade/bcbsdc/)
 - Upstream contribution: [llama.cpp issue #34332](https://github.com/ggml-org/llama.cpp/issues/34332)
