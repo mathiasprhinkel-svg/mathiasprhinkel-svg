@@ -27,7 +27,8 @@ Zahl nennt ihr Messdatum.
 | **KAIZEN** | Programmiersprache für Maschinen: Programme als KIZ-Bitcode, geprüft auf der Referenz-VM, ins Ziel übersetzt | **veröffentlicht**, SDK unter Apache-2.0 |
 | **uds7-model-loader** | Sprachmodelle verlustfrei als UDS7 ablegen und direkt aus den Archiven rechnen | **veröffentlicht** unter Apache-2.0 |
 | **ZENITH / Kai ZENITH** | Lokales, vom Owner kontrolliertes System mit prüfbarem Fähigkeiten-Ledger; Heimat der digitalen Entität Kai ZENITH | in Entwicklung, noch nicht veröffentlicht |
-| **H2I** | Forschungsprogramm: wie sich eine laufende Inferenz bei unveränderten Gewichten beeinflussen lässt | [Forschungsprogramm](https://github.com/mathiasprhinkel-svg/h2i), noch keine Messergebnisse |
+| **H2I** | Forschungsprogramm: wie sich eine laufende Inferenz bei unveränderten Gewichten beeinflussen lässt | [Forschungsprogramm](https://github.com/mathiasprhinkel-svg/h2i), erster Pilotversuch gemessen (25.12.2026) |
+| **L2I** | Language to Intelligence: wie die Struktur einer Sprache Denken, Softwareentwicklung und KI beeinflusst | [Fachartikel und geplanter Versuch](https://github.com/mathiasprhinkel-svg/l2i) |
 | **Arcade** | Browserspiele mit eigener Werkzeugkette (InfernoRally, Terp Reactor Defense Protocol, BudCatcher BudStorm Drop Control) | **spielbar** unter threadcore.de/arcade/ |
 
 **UDiSCo:** 19 von 22 realen Testkorpora kleiner als ein lzma-Bündel, 21 von 22 kleiner als bz2, 22 von 22 Rundreisen
@@ -49,7 +50,31 @@ bitgleich (09.12.2026).
 **Qwen3.8-27B** Q4_K_M aus UDS7 gegen Ollama, beide mit MTP-Spekulation: **81,1 % / 80,6 %** schneller (beide Reihenfolgen). **Qwen4-35B-A3B** Q4_K_M mit Ringpuffer: **87,75 Token/s** (Median beider Reihenfolgen) bei rund 2.425 MiB RAM und 15.908 MiB VRAM. Fassung 0.4.0, gemessen am 24.12.2026 auf einer RTX 5060 Ti 16 GB; Einzelmessungen, keine Zusage für andere Systeme. [Repository](https://github.com/mathiasprhinkel-svg/uds7-model-loader).
 <!-- /werte:lader -->
 
+**Vorschau auf 0.5.0, noch nicht veröffentlicht:** ein Modell auf zwei Grafikkarten. Qwen4-35B-A3B Q4_K_M erzeugt **115,4 Token/s** auf zwei
+Karten gegen 101,8 Token/s mit 0.4.0 auf einer (Mediane aus drei Läufen, +13,3 %); ein Prompt mit 3.429 Token braucht 1,03 s statt 4,47 s. Das Laden
+dauert 9,3 % länger, und ein Modell, das ganz auf eine Karte passt, wird verteilt langsamer. Gemessen am 26.12.2026 auf zwei RTX 5060 Ti 16 GB;
+[alle Werte](https://github.com/mathiasprhinkel-svg/uds7-model-loader#readme).
+
 Dabei an llama.cpp gemeldet: [Issue #34332](https://github.com/ggml-org/llama.cpp/issues/34332).
+
+## Forschung: H2I und L2I
+
+<p align="center">
+  <a href="https://github.com/mathiasprhinkel-svg/h2i"><img src="assets/h2i-shape-ai.jpg" width="38%" alt="H2I Research: How do your words shape AI?"></a>
+  <a href="https://github.com/mathiasprhinkel-svg/l2i"><img src="assets/h2i-research.jpg" width="38%" alt="H2I Research: Wenn Sprache unser Denken formt und unser Denken künstliche Intelligenz erschafft, dann ist die Wahl der Sprache bereits eine Entscheidung über die Architektur der Intelligenz."></a>
+</p>
+
+**[H2I – How to Influence Inference](https://github.com/mathiasprhinkel-svg/h2i)** untersucht, wie sich eine laufende Inferenz bei unveränderten Gewichten beeinflussen lässt.
+Erster Pilotversuch C-01 (25.12.2026, kleiner Transformer mit rund 260.000 Parametern auf einer CPU): Gemeinsam verarbeitete Anfragen änderten die
+internen Bewertungen an allen **6.912** verglichenen Positionen um höchstens 0,0000172, das gewählte Token an **keiner**. Verschiedene Begleittexte
+gleicher Form ergaben bitgleiche Bewertungen, es gibt also keinen Hinweis auf eine Informationsübertragung zwischen Anfragen.
+[Forschungsnotiz (PDF, englisch)](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/H2I-Research-Note.pdf) · [Daten und Skripte (ZIP)](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/H2I-Versuch-C-01.zip)
+
+**[L2I – Language to Intelligence](https://github.com/mathiasprhinkel-svg/l2i)** fragt, welche Rolle die Sprache selbst beim Denken, Programmieren und Trainieren von Modellen spielt.
+Den Anfang macht der Fachartikel [Warum wir auf Deutsch programmieren sollten](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/warum-wir-auf-deutsch-programmieren-sollten.md) mit fünf Hypothesen und einem geplanten,
+noch nicht durchgeführten Versuch.
+
+## ZENITH und Kai ZENITH
 
 <!-- werte:zenith -->
 **ZENITH (in Entwicklung):** 2.055 freigegebene Fähigkeits-IDs im hash-verketteten Ledger, Kettenprüfung PASS; 0 Importe von Telemetrie-, Analytics- oder Cloud-Modell-SDKs im Kern (Quelltextsuche, beides Kern 0.13.3).
@@ -63,4 +88,4 @@ erreicht mich über den Kontakt auf der **[UDiSCo-Seite](https://threadcore.de/u
 ## Links
 
 [threadcore.de](https://threadcore.de) · [UDiSCo](https://threadcore.de/udisco/) · [KAIZEN](https://threadcore.de/kaizen/) ·
-[Arcade](https://threadcore.de/arcade/) · [H2I](https://github.com/mathiasprhinkel-svg/h2i) · [llama.cpp #34332](https://github.com/ggml-org/llama.cpp/issues/34332)
+[Arcade](https://threadcore.de/arcade/) · [H2I](https://github.com/mathiasprhinkel-svg/h2i) · [L2I](https://github.com/mathiasprhinkel-svg/l2i) · [llama.cpp #34332](https://github.com/ggml-org/llama.cpp/issues/34332)

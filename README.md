@@ -37,7 +37,8 @@ our numbers say when they were measured.
 | **KAIZEN** | Programming language for machines: programs as KIZ bitcode, checked on a reference VM, translated to the target | **released**, SDK under Apache-2.0 |
 | **uds7-model-loader** | Converts language models losslessly to UDS7 and runs them straight from the archives | **released** under Apache-2.0 |
 | **ZENITH / Kai ZENITH** | Local, owner-controlled system with an auditable capability ledger; home of the digital entity Kai ZENITH | in development, not yet released |
-| **H2I** | Research programme: how to influence a running inference without changing the trained weights | [research programme](https://github.com/mathiasprhinkel-svg/h2i), no measurements yet |
+| **H2I** | Research programme: how to influence a running inference without changing the trained weights | [research programme](https://github.com/mathiasprhinkel-svg/h2i), first pilot measured (25.12.2026) |
+| **L2I** | Language to Intelligence: how the structure of a language affects thinking, software development and AI | [article and planned experiment](https://github.com/mathiasprhinkel-svg/l2i) (German) |
 | **Arcade** | Browser games built with our own tool chain (InfernoRally, Terp Reactor Defense Protocol, BudCatcher BudStorm Drop Control) | **playable** at threadcore.de/arcade/ |
 
 ### UDiSCo: Universal Digital Data Structure Compiler
@@ -86,8 +87,30 @@ memory limits. Measured on one RTX 5060 Ti 16 GB:
 Version 0.4.0, measured 24.12.2026 on one RTX 5060 Ti 16 GB. Single measurements, no promise for other systems. Repository: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
 <!-- /werte:lader -->
 
+**Preview of 0.5.0, not yet released:** one model spread over two graphics cards. Qwen4-35B-A3B Q4_K_M generates **115.4 tokens/s**
+on two cards against 101.8 tokens/s with 0.4.0 on one (medians of three runs, +13.3 %); a prompt of 3,429 tokens is processed in 1.03 s
+instead of 4.47 s. Loading takes 9.3 % longer, and a model that already fits on one card becomes slower when it is spread. Measured
+26.12.2026 on two RTX 5060 Ti 16 GB; [all values](https://github.com/mathiasprhinkel-svg/uds7-model-loader#readme).
+
 While building it we reported an upstream issue to llama.cpp:
 [ggml-org/llama.cpp#34332](https://github.com/ggml-org/llama.cpp/issues/34332).
+
+### Research: H2I and L2I
+
+<p align="center">
+  <a href="https://github.com/mathiasprhinkel-svg/h2i"><img src="assets/h2i-shape-ai.jpg" width="38%" alt="H2I Research: How do your words shape AI?"></a>
+  <a href="https://github.com/mathiasprhinkel-svg/l2i"><img src="assets/h2i-research.jpg" width="38%" alt="H2I Research, quotation in German: if language shapes our thinking and our thinking creates artificial intelligence, the choice of language is already a decision about the architecture of intelligence."></a>
+</p>
+
+**[H2I – How to Influence Inference](https://github.com/mathiasprhinkel-svg/h2i)** asks how a running inference can be influenced without changing the trained weights.
+First pilot C-01 (25.12.2026, a small transformer with about 260,000 parameters on a CPU): processing requests together changed the internal
+scores at all **6,912** compared positions, by at most 0.0000172, and the chosen token at **none**. Different companion texts of the same shape
+gave bit-identical scores, so there is no sign of information passing between requests.
+[Research note (PDF)](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/H2I-Research-Note.pdf) · [data and scripts (ZIP)](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/H2I-Versuch-C-01.zip)
+
+**[L2I – Language to Intelligence](https://github.com/mathiasprhinkel-svg/l2i)** asks what role the language itself plays in thinking, programming and training models. It starts with
+the article [Warum wir auf Deutsch programmieren sollten](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/warum-wir-auf-deutsch-programmieren-sollten.md) ("Why we should program in German", in German), with five hypotheses and
+a planned experiment that has not been run yet.
 
 ### ZENITH and Kai ZENITH *(in development, not yet released)*
 
@@ -127,6 +150,8 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 - ZENITH and Kai ZENITH
 
 **Planned**
+- uds7-model-loader 0.5.0 with support for several graphics cards
+- the L2I comparison of German and English identifiers in code
 - a public, reproducible UDiSCo benchmark (today 22 corpora, measured internally)
 - independent repetition of our measurements by third parties
 - runs of the KAIZEN Arduino and CUDA targets on real hardware
@@ -146,5 +171,6 @@ technology or talk about investment, please get in touch through the contact on 
 - uds7-model-loader: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
 - KAIZEN SDK: <https://threadcore.de/kaizen/>
 - H2I research programme: <https://github.com/mathiasprhinkel-svg/h2i>
+- L2I, language and intelligence: <https://github.com/mathiasprhinkel-svg/l2i>
 - Arcade: <https://threadcore.de/arcade/> · [InfernoRally](https://threadcore.de/arcade/irally/) · [Terp Reactor Defense Protocol](https://threadcore.de/arcade/trdp/) · [BudCatcher BudStorm Drop Control](https://threadcore.de/arcade/bcbsdc/)
 - Upstream contribution: [llama.cpp issue #34332](https://github.com/ggml-org/llama.cpp/issues/34332)
