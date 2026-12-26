@@ -13,7 +13,7 @@
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
 
 [![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de) <!-- werte:marke -->
-[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.46.6-2563eb)](https://threadcore.de/udisco/)
+[![UDiSCo](https://img.shields.io/badge/UDiSCo-1.47.0-2563eb)](https://threadcore.de/udisco/)
 [![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.5.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
 <!-- werte:sdkbadge -->
 [![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.7.0-0f766e)](https://threadcore.de/kaizen/)
@@ -28,7 +28,7 @@ our numbers say when they were measured.
 *German version: [README.de.md](README.de.md)*
 
 <!-- werte:kopf -->
-[![UDiSCo 1.46.6: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
+[![UDiSCo 1.47.0: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
 
 [![UDS7 Model Loader 0.5.0: local AI, optimised inference](assets/uds7-model-loader-en.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
@@ -63,7 +63,7 @@ Unpacking needs no learned model, only the recipe and the codec.
 - **5× 1st place of 32** and **2× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.46.6; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
 - Calgary packed as a whole: **14.2%** smaller than 7-Zip PPMd; Silesia provisionally 2nd behind 7-Zip ([measurements of 26.12.2026](https://threadcore.de/udisco/#packervergleich))
 
-Current tool version 1.46.6, released 24.12.2026. Download: <https://threadcore.de/udisco/>
+Current tool version 1.47.0, released 26.12.2026. Download: <https://threadcore.de/udisco/>
 <!-- /werte:udisco -->
 
 ### KAIZEN: a programming language for machines
@@ -148,7 +148,7 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 
 **Available today**
 <!-- werte:stand -->
-- UDiSCo tool 1.46.6 for Windows and Linux (released 24.12.2026)
+- UDiSCo tool 1.47.0 for Windows and Linux (released 26.12.2026)
 - uds7-model-loader 0.5.0 under Apache-2.0 (measured on Windows with CUDA)
 <!-- /werte:stand -->
 <!-- werte:sdkstand -->
