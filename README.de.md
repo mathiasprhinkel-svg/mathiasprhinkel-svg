@@ -1,3 +1,9 @@
+> **Neuer Artikel:** [Running Qwen4 from UDS7 on a 16 GB GPU](https://threadcore.de/udisco/publicity/running-qwen4-from-uds7-16-gb-gpu.html)
+> 26.12.2026, englisch, von Mathias P.R. Hinkel: Ein zuschaltbarer Ringpuffer senkt den höchsten Arbeitssatz des Laders um 89,5 % und behält
+> 93,1 % der Erzeugungsgeschwindigkeit. Was das spart und was nicht. Eigene Messungen von ThreadCore auf einem Rechner.
+
+<!-- -->
+
 > **Artikel:** [Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)  
 > Gastbeitrag auf BuildForPeople (englisch, 24.12.2026) von Mathias P.R. Hinkel, Entwickler von UDiSCo: was verlustfreie Kompression von
 > Modellgewichten wirklich spart und wie man eine Kopie Byte für Byte prüft. Die Messwerte sind eigene Messungen von ThreadCore.

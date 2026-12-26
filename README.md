@@ -1,3 +1,9 @@
+> **New article:** [Running Qwen4 from UDS7 on a 16 GB GPU](https://threadcore.de/udisco/publicity/running-qwen4-from-uds7-16-gb-gpu.html)
+> 26 December 2026, by Mathias P.R. Hinkel: an optional ring buffer cuts the loader's peak working set by 89.5 % and keeps 93.1 % of the
+> generation speed. What that saves, and what it does not. ThreadCore's own measurements on one machine.
+
+<!-- -->
+
 > **Article:** [Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)  
 > Guest post on BuildForPeople (24 December 2026) by Mathias P.R. Hinkel, developer of UDiSCo: what lossless compression of model weights
 > really saves, and how to check a copy byte by byte. The benchmark figures are ThreadCore's own measurements.
