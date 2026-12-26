@@ -30,7 +30,7 @@ our numbers say when they were measured.
 <!-- werte:kopf -->
 [![UDiSCo 1.46.6: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
 
-[![UDS7 Model Loader 0.4.0: local AI, optimised inference](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
+[![UDS7 Model Loader 0.4.0: local AI, optimised inference](assets/uds7-model-loader-en.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
 
 ---
