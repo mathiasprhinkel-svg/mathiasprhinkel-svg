@@ -37,7 +37,7 @@ our numbers say when they were measured.
 | **KAIZEN** | Programming language for machines: programs as KIZ bitcode, checked on a reference VM, translated to the target | **released**, SDK under Apache-2.0 |
 | **uds7-model-loader** | Converts language models losslessly to UDS7 and runs them straight from the archives | **released** under Apache-2.0 |
 | **ZENITH / Kai ZENITH** | Local, owner-controlled system with an auditable capability ledger; home of the digital entity Kai ZENITH | in development, not yet released |
-| **H2I** | Research programme: how to influence a running inference without changing the trained weights | [research programme](https://github.com/mathiasprhinkel-svg/h2i), first pilot measured (25.12.2026) |
+| **H2I** | Research programme: how to influence a running inference without changing the trained weights | [research programme](https://github.com/mathiasprhinkel-svg/h2i), first pilots measured (25./26.12.2026) |
 | **L2I** | Language to Intelligence: how the structure of a language affects thinking, software development and AI | [article and planned experiment](https://github.com/mathiasprhinkel-svg/l2i) (German) |
 | **Arcade** | Browser games built with our own tool chain (InfernoRally, Terp Reactor Defense Protocol, BudCatcher BudStorm Drop Control) | **playable** at threadcore.de/arcade/ |
 
@@ -107,6 +107,10 @@ First pilot C-01 (25.12.2026, a small transformer with about 260,000 parameters 
 scores at all **6,912** compared positions, by at most 0.0000172, and the chosen token at **none**. Different companion texts of the same shape
 gave bit-identical scores, so there is no sign of information passing between requests.
 [Research note (PDF)](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/H2I-Research-Note.pdf) · [data and scripts (ZIP)](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/H2I-Versuch-C-01.zip)
+
+Pilots of 26.12.2026 with a small local test model (Qwen2.5-Coder 0.5B, not Kai ZENITH): prioritising stored knowledge picked the
+matching source more often (114 instead of 94 of 192), but the number of correct answers stayed the same, **54 of 192** with and without it,
+and two simpler controls did better. A benefit is not proven. [Setup, raw data and limits](https://github.com/mathiasprhinkel-svg/h2i/blob/main/docs/08-pilotreihen.md)
 
 **[L2I – Language to Intelligence](https://github.com/mathiasprhinkel-svg/l2i)** asks what role the language itself plays in thinking, programming and training models. It starts with
 the article [Warum wir auf Deutsch programmieren sollten](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/warum-wir-auf-deutsch-programmieren-sollten.md) ("Why we should program in German", in German), with five hypotheses and

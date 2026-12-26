@@ -27,7 +27,7 @@ Zahl nennt ihr Messdatum.
 | **KAIZEN** | Programmiersprache für Maschinen: Programme als KIZ-Bitcode, geprüft auf der Referenz-VM, ins Ziel übersetzt | **veröffentlicht**, SDK unter Apache-2.0 |
 | **uds7-model-loader** | Sprachmodelle verlustfrei als UDS7 ablegen und direkt aus den Archiven rechnen | **veröffentlicht** unter Apache-2.0 |
 | **ZENITH / Kai ZENITH** | Lokales, vom Owner kontrolliertes System mit prüfbarem Fähigkeiten-Ledger; Heimat der digitalen Entität Kai ZENITH | in Entwicklung, noch nicht veröffentlicht |
-| **H2I** | Forschungsprogramm: wie sich eine laufende Inferenz bei unveränderten Gewichten beeinflussen lässt | [Forschungsprogramm](https://github.com/mathiasprhinkel-svg/h2i), erster Pilotversuch gemessen (25.12.2026) |
+| **H2I** | Forschungsprogramm: wie sich eine laufende Inferenz bei unveränderten Gewichten beeinflussen lässt | [Forschungsprogramm](https://github.com/mathiasprhinkel-svg/h2i), erste Pilotversuche gemessen (25./26.12.2026) |
 | **L2I** | Language to Intelligence: wie die Struktur einer Sprache Denken, Softwareentwicklung und KI beeinflusst | [Fachartikel und geplanter Versuch](https://github.com/mathiasprhinkel-svg/l2i) |
 | **Arcade** | Browserspiele mit eigener Werkzeugkette (InfernoRally, Terp Reactor Defense Protocol, BudCatcher BudStorm Drop Control) | **spielbar** unter threadcore.de/arcade/ |
 
@@ -69,6 +69,10 @@ Erster Pilotversuch C-01 (25.12.2026, kleiner Transformer mit rund 260.000 Param
 internen Bewertungen an allen **6.912** verglichenen Positionen um höchstens 0,0000172, das gewählte Token an **keiner**. Verschiedene Begleittexte
 gleicher Form ergaben bitgleiche Bewertungen, es gibt also keinen Hinweis auf eine Informationsübertragung zwischen Anfragen.
 [Forschungsnotiz (PDF, englisch)](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/H2I-Research-Note.pdf) · [Daten und Skripte (ZIP)](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/H2I-Versuch-C-01.zip)
+
+Pilotreihen vom 26.12.2026 mit einem kleinen lokalen Testmodell (Qwen2.5-Coder 0.5B, nicht Kai ZENITH): Die Priorisierung gespeicherten Wissens
+wählte öfter die passende Quelle (114 statt 94 von 192), die Zahl richtiger Antworten blieb aber gleich, **54 von 192** mit und ohne sie, und zwei
+einfachere Kontrollen waren besser. Ein Nutzen ist nicht belegt. [Aufbau, Rohdaten und Grenzen](https://github.com/mathiasprhinkel-svg/h2i/blob/main/docs/08-pilotreihen.md)
 
 **[L2I – Language to Intelligence](https://github.com/mathiasprhinkel-svg/l2i)** fragt, welche Rolle die Sprache selbst beim Denken, Programmieren und Trainieren von Modellen spielt.
 Den Anfang macht der Fachartikel [Warum wir auf Deutsch programmieren sollten](https://github.com/mathiasprhinkel-svg/l2i/blob/main/docs/warum-wir-auf-deutsch-programmieren-sollten.md) mit fünf Hypothesen und einem geplanten,
