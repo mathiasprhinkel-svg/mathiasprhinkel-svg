@@ -22,7 +22,7 @@ Zahl nennt ihr Messdatum.
 <!-- werte:kopf -->
 [![UDiSCo 1.46.6: UDS7 gegen die bekanntesten Packer, Plätze der inoffiziellen Weltrangliste](assets/udisco-de.jpg)](https://threadcore.de/udisco/)
 
-[![UDS7 Model Loader 0.4.0: mehr Leistung aus vorhandener Hardware](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
+[![UDS7 Model Loader 0.5.0: mehr Leistung aus vorhandener Hardware](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
 
 ## Projekte
@@ -53,13 +53,13 @@ Auf gemischten Alltagsdaten **34 %** kleiner als ZIP und **20 %** kleiner als xz
 bitgleich (09.12.2026).
 
 <!-- werte:lader -->
-**Qwen3.8-27B** Q4_K_M aus UDS7 gegen Ollama, beide mit MTP-Spekulation: **81,1 % / 80,6 %** schneller (beide Reihenfolgen). **Qwen4-35B-A3B** Q4_K_M mit Ringpuffer: **87,75 Token/s** (Median beider Reihenfolgen) bei rund 2.425 MiB RAM und 15.908 MiB VRAM. Fassung 0.4.0, gemessen am 24.12.2026 auf einer RTX 5060 Ti 16 GB; Einzelmessungen, keine Zusage für andere Systeme. [Repository](https://github.com/mathiasprhinkel-svg/uds7-model-loader).
+**Qwen3.8-27B** Q4_K_M aus UDS7 gegen Ollama, beide mit MTP-Spekulation: **77,0 % / 78,1 %** schneller (beide Reihenfolgen). **Qwen4-35B-A3B** Q4_K_M mit Ringpuffer: **83,28 Token/s** (Median aus 12 Läufen) bei rund 2.427 MiB RAM und 15.629 MiB VRAM. Fassung 0.5.0, gemessen am 26.12.2026 auf einer RTX 5060 Ti 16 GB; Einzelmessungen, keine Zusage für andere Systeme. [Repository](https://github.com/mathiasprhinkel-svg/uds7-model-loader).
 <!-- /werte:lader -->
 
-**Vorschau auf 0.5.0, noch nicht veröffentlicht:** ein Modell auf zwei Grafikkarten. Qwen4-35B-A3B Q4_K_M erzeugt **115,4 Token/s** auf zwei
-Karten gegen 101,8 Token/s mit 0.4.0 auf einer (Mediane aus drei Läufen, +13,3 %); ein Prompt mit 3.429 Token braucht 1,03 s statt 4,47 s. Das Laden
-dauert 9,3 % länger, und ein Modell, das ganz auf eine Karte passt, wird verteilt langsamer. Gemessen am 26.12.2026 auf zwei RTX 5060 Ti 16 GB;
-[alle Werte](https://github.com/mathiasprhinkel-svg/uds7-model-loader#readme).
+**Neu in 0.5.0:** ein Modell auf mehreren Grafikkarten. Auf zwei RTX 5060 Ti 16 GB war jedes gemessene Modell im Schnitt schneller als mit Ollama
+(Token/s, beide Reihenfolgen): Qwen4-35B-A3B Q4_K_M **115,74 / 116,70** gegen 73,45 / 73,29, Qwen3.6-35B-A3B UD-Q3_K_S 106,32 / 107,00 gegen
+98,89 / 99,71, BF16 29,26 / 29,49 gegen 24,95 / 24,94. Qwen3.8-27B liegt nur knapp vorn (51,11 / 52,23 gegen 50,56 / 51,48) und nicht bei jeder
+Frage. Auf einer Karte ist 0.5.0 so schnell wie 0.4.0. Gemessen am 26.12.2026; [alle Werte](https://github.com/mathiasprhinkel-svg/uds7-model-loader#readme).
 
 Dabei an llama.cpp gemeldet: [Issue #34332](https://github.com/ggml-org/llama.cpp/issues/34332).
 

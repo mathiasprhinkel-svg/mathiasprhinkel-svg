@@ -14,7 +14,7 @@
 
 [![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de) <!-- werte:marke -->
 [![UDiSCo](https://img.shields.io/badge/UDiSCo-1.46.6-2563eb)](https://threadcore.de/udisco/)
-[![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.4.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
+[![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.5.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
 <!-- werte:sdkbadge -->
 [![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.7.0-0f766e)](https://threadcore.de/kaizen/)
 <!-- /werte:sdkbadge -->
@@ -30,7 +30,7 @@ our numbers say when they were measured.
 <!-- werte:kopf -->
 [![UDiSCo 1.46.6: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
 
-[![UDS7 Model Loader 0.4.0: local AI, optimised inference](assets/uds7-model-loader-en.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
+[![UDS7 Model Loader 0.5.0: local AI, optimised inference](assets/uds7-model-loader-en.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
 
 ---
@@ -87,16 +87,16 @@ memory limits. Measured on one RTX 5060 Ti 16 GB:
 
 - an MoE language model with 35,951,822,704 parameters (BF16) converted into **49 archives (47.73 GB)**, independent round trip **bit-identical**, output logits bit-identical to the source (09.12.2026)
 <!-- werte:lader -->
-- **Qwen3.8-27B** Q4_K_M from UDS7 against Ollama, both with MTP speculation: **81.1 % / 80.6 %** faster (both run orders)
-- **Qwen4-35B-A3B** Q4_K_M with ring buffer: **87.75 tokens/s** (median of both orders) with about 2,425 MiB RAM and 15,908 MiB VRAM
+- **Qwen3.8-27B** Q4_K_M from UDS7 against Ollama, both with MTP speculation: **77.0 % / 78.1 %** faster (both run orders)
+- **Qwen4-35B-A3B** Q4_K_M with ring buffer: **83.28 tokens/s** (median of 12 runs) with about 2,427 MiB RAM and 15,629 MiB VRAM
 
-Version 0.4.0, measured 24.12.2026 on one RTX 5060 Ti 16 GB. Single measurements, no promise for other systems. Repository: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
+Version 0.5.0, measured 26.12.2026 on one RTX 5060 Ti 16 GB. Single measurements, no promise for other systems. Repository: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
 <!-- /werte:lader -->
 
-**Preview of 0.5.0, not yet released:** one model spread over two graphics cards. Qwen4-35B-A3B Q4_K_M generates **115.4 tokens/s**
-on two cards against 101.8 tokens/s with 0.4.0 on one (medians of three runs, +13.3 %); a prompt of 3,429 tokens is processed in 1.03 s
-instead of 4.47 s. Loading takes 9.3 % longer, and a model that already fits on one card becomes slower when it is spread. Measured
-26.12.2026 on two RTX 5060 Ti 16 GB; [all values](https://github.com/mathiasprhinkel-svg/uds7-model-loader#readme).
+**New in 0.5.0:** one model spread over several graphics cards. On two RTX 5060 Ti 16 GB, each model generated faster on average than with Ollama
+(tokens/s, both run orders): Qwen4-35B-A3B Q4_K_M **115.74 / 116.70** against 73.45 / 73.29, Qwen3.6-35B-A3B UD-Q3_K_S 106.32 / 107.00 against
+98.89 / 99.71, BF16 29.26 / 29.49 against 24.95 / 24.94. Qwen3.8-27B is only narrowly ahead (51.11 / 52.23 against 50.56 / 51.48) and not on every
+question. On one card, 0.5.0 is as fast as 0.4.0. Measured 26.12.2026; [all values](https://github.com/mathiasprhinkel-svg/uds7-model-loader#readme).
 
 While building it we reported an upstream issue to llama.cpp:
 [ggml-org/llama.cpp#34332](https://github.com/ggml-org/llama.cpp/issues/34332).
@@ -149,7 +149,7 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 **Available today**
 <!-- werte:stand -->
 - UDiSCo tool 1.46.6 for Windows and Linux (released 24.12.2026)
-- uds7-model-loader 0.4.0 under Apache-2.0 (measured on Windows with CUDA)
+- uds7-model-loader 0.5.0 under Apache-2.0 (measured on Windows with CUDA)
 <!-- /werte:stand -->
 <!-- werte:sdkstand -->
 - KAIZEN SDK 0.7.0 (released 23.12.2026)
