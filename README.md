@@ -61,9 +61,9 @@ Unpacking needs no learned model, only the recipe and the codec.
 <!-- werte:udisco -->
 - on a mixed everyday sample **34 %** smaller than ZIP and **20 %** smaller than xz / 7-Zip (UDS7 1.47.0 (27.12.2026))
 - **6× 1st place of 31–32** and **1× place 1–2** in our unofficial ranking against published corpus results (UDiSCo 1.47.0; [all places, including the weaker ones](https://threadcore.de/udisco/#korpusvergleich))
-- Calgary packed as a whole: **14.2%** smaller than 7-Zip PPMd; Silesia provisionally 2nd behind 7-Zip ([measurements of 26.12.2026](https://threadcore.de/udisco/#packervergleich))
+- Calgary packed as a whole: **14.2%** smaller than 7-Zip PPMd; Silesia provisionally 2nd behind 7-Zip ([measurements of 27.12.2026](https://threadcore.de/udisco/#packervergleich))
 
-Current tool version 1.47.0, released 26.12.2026. Download: <https://threadcore.de/udisco/>
+Current tool version 1.47.0, released 27.12.2026. Download: <https://threadcore.de/udisco/>
 <!-- /werte:udisco -->
 
 ### KAIZEN: a programming language for machines
@@ -148,7 +148,7 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 
 **Available today**
 <!-- werte:stand -->
-- UDiSCo tool 1.47.0 for Windows and Linux (released 26.12.2026)
+- UDiSCo tool 1.47.0 for Windows and Linux (released 27.12.2026)
 - uds7-model-loader 0.5.0 under Apache-2.0 (measured on Windows with CUDA)
 <!-- /werte:stand -->
 <!-- werte:sdkstand -->
