@@ -1,14 +1,20 @@
 > **Neuer Artikel:** [Running Qwen4 from UDS7 on a 16 GB GPU](https://threadcore.de/udisco/publicity/running-qwen4-from-uds7-16-gb-gpu.html)
-> 26.12.2026, englisch, von Mathias P.R. Hinkel: Ein zuschaltbarer Ringpuffer senkt den höchsten Arbeitssatz des Laders um 89,5 % und behält
+> 26.12.2026, englisch, von Mathias Hinkel, CIER: Ein zuschaltbarer Ringpuffer senkt den höchsten Arbeitssatz des Laders um 89,5 % und behält
 > 93,1 % der Erzeugungsgeschwindigkeit. Was das spart und was nicht. Eigene Messungen von ThreadCore auf einem Rechner.
 
 <!-- -->
 
 > **Artikel:** [Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)  
-> Gastbeitrag auf BuildForPeople (englisch, 24.12.2026) von Mathias P.R. Hinkel, Entwickler von UDiSCo: was verlustfreie Kompression von
+> Gastbeitrag auf BuildForPeople (englisch, 24.12.2026) von Mathias Hinkel, CIER, Entwickler von UDiSCo: was verlustfreie Kompression von
 > Modellgewichten wirklich spart und wie man eine Kopie Byte für Byte prüft. Die Messwerte sind eigene Messungen von ThreadCore.
 
-# Mathias P.R. Hinkel · ThreadCore
+# Mathias Hinkel, CIER
+
+**Founder & Head of Research, ThreadCore**<br>
+Principal Researcher in Computational Information Efficiency Science (CIES)<br>
+Computational Information Efficiency Researcher (CIER)
+
+*Lossless Compression · Artificial Intelligence · Computational Efficiency*
 
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
 
@@ -22,7 +28,7 @@ Zahl nennt ihr Messdatum.
 <!-- werte:kopf -->
 [![UDiSCo 1.47.2: UDS7 gegen die bekanntesten Packer, Plätze der inoffiziellen Weltrangliste](assets/udisco-de.jpg)](https://threadcore.de/udisco/)
 
-[![UDS7 Model Loader 0.5.0: mehr Leistung aus vorhandener Hardware](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
+[![UDS7 Model Loader 0.6.0: mehr Leistung aus vorhandener Hardware](assets/uds7-model-loader.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
 
 ## Projekte
@@ -53,7 +59,7 @@ Auf gemischten Alltagsdaten **34 %** kleiner als ZIP und **20 %** kleiner als xz
 bitgleich (09.12.2026).
 
 <!-- werte:lader -->
-**Qwen3.8-27B** Q4_K_M aus UDS7 gegen Ollama, beide mit MTP-Spekulation: **77,0 % / 78,1 %** schneller (beide Reihenfolgen). **Qwen4-35B-A3B** Q4_K_M mit Ringpuffer: **83,28 Token/s** (Median aus 12 Läufen) bei rund 2.427 MiB RAM und 15.629 MiB VRAM. Fassung 0.5.0, gemessen am 26.12.2026 auf einer RTX 5060 Ti 16 GB; Einzelmessungen, keine Zusage für andere Systeme. [Repository](https://github.com/mathiasprhinkel-svg/uds7-model-loader).
+**Qwen3.8-27B** Q4_K_M aus UDS7 gegen Ollama, beide mit MTP-Spekulation: **79,6 % / 77,8 %** schneller (beide Reihenfolgen). **Qwen4-35B-A3B** Q4_K_M mit Ringpuffer: **82,72 Token/s** (Median aus 2 Läufen) bei rund 2.462 MiB RAM und 15.464 MiB VRAM. Fassung 0.6.0, gemessen am 29.12.2026 auf einer RTX 5060 Ti 16 GB; Einzelmessungen, keine Zusage für andere Systeme. [Repository](https://github.com/mathiasprhinkel-svg/uds7-model-loader).
 <!-- /werte:lader -->
 
 **Neu in 0.5.0:** ein Modell auf mehreren Grafikkarten. Auf zwei RTX 5060 Ti 16 GB war jedes gemessene Modell im Schnitt schneller als mit Ollama
@@ -87,7 +93,7 @@ noch nicht durchgeführten Versuch.
 ## ZENITH und Kai ZENITH
 
 <!-- werte:zenith -->
-**ZENITH (in Entwicklung):** 2.055 freigegebene Fähigkeits-IDs im hash-verketteten Ledger, Kettenprüfung PASS; 0 Importe von Telemetrie-, Analytics- oder Cloud-Modell-SDKs im Kern (Quelltextsuche, beides Kern 0.13.4).
+**ZENITH (in Entwicklung):** 2.055 freigegebene Fähigkeits-IDs im hash-verketteten Ledger, Kettenprüfung PASS; 0 Importe von Telemetrie-, Analytics- oder Cloud-Modell-SDKs im Kern (Quelltextsuche, beides Kern 0.13.5).
 <!-- /werte:zenith -->
 
 ## Unterstützen oder investieren

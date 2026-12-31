@@ -1,20 +1,26 @@
 > **New article:** [Running Qwen4 from UDS7 on a 16 GB GPU](https://threadcore.de/udisco/publicity/running-qwen4-from-uds7-16-gb-gpu.html)
-> 26 December 2026, by Mathias P.R. Hinkel: an optional ring buffer cuts the loader's peak working set by 89.5 % and keeps 93.1 % of the
+> 26 December 2026, by Mathias Hinkel, CIER: an optional ring buffer cuts the loader's peak working set by 89.5 % and keeps 93.1 % of the
 > generation speed. What that saves, and what it does not. ThreadCore's own measurements on one machine.
 
 <!-- -->
 
 > **Article:** [Can AI model weights be compressed without losing information?](https://buildforpeople.dev/articles/compress-ai-model-weights-without-losing-information)  
-> Guest post on BuildForPeople (24 December 2026) by Mathias P.R. Hinkel, developer of UDiSCo: what lossless compression of model weights
+> Guest post on BuildForPeople (24 December 2026) by Mathias Hinkel, CIER, developer of UDiSCo: what lossless compression of model weights
 > really saves, and how to check a copy byte by byte. The benchmark figures are ThreadCore's own measurements.
 
-# Mathias P.R. Hinkel · ThreadCore
+# Mathias Hinkel, CIER
+
+**Founder & Head of Research, ThreadCore**<br>
+Principal Researcher in Computational Information Efficiency Science (CIES)<br>
+Computational Information Efficiency Researcher (CIER)
+
+*Lossless Compression · Artificial Intelligence · Computational Efficiency*
 
 <img src="https://threadcore.de/images/icon.png" alt="ThreadCore logo" width="96" align="right">
 
 [![Website](https://img.shields.io/badge/web-threadcore.de-1f2937)](https://threadcore.de) <!-- werte:marke -->
 [![UDiSCo](https://img.shields.io/badge/UDiSCo-1.47.2-2563eb)](https://threadcore.de/udisco/)
-[![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.5.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
+[![uds7-model-loader](https://img.shields.io/badge/uds7--model--loader-0.6.0-0891b2)](https://github.com/mathiasprhinkel-svg/uds7-model-loader) <!-- /werte:marke -->
 <!-- werte:sdkbadge -->
 [![KAIZEN SDK](https://img.shields.io/badge/KAIZEN_SDK-0.7.0-0f766e)](https://threadcore.de/kaizen/)
 <!-- /werte:sdkbadge -->
@@ -30,7 +36,7 @@ our numbers say when they were measured.
 <!-- werte:kopf -->
 [![UDiSCo 1.47.2: UDS7 against the best-known packers, places in the unofficial world ranking](assets/udisco-en.jpg)](https://threadcore.de/udisco/)
 
-[![UDS7 Model Loader 0.5.0: local AI, optimised inference](assets/uds7-model-loader-en.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
+[![UDS7 Model Loader 0.6.0: local AI, optimised inference](assets/uds7-model-loader-en.jpg)](https://github.com/mathiasprhinkel-svg/uds7-model-loader)
 <!-- /werte:kopf -->
 
 ---
@@ -87,10 +93,10 @@ memory limits. Measured on one RTX 5060 Ti 16 GB:
 
 - an MoE language model with 35,951,822,704 parameters (BF16) converted into **49 archives (47.73 GB)**, independent round trip **bit-identical**, output logits bit-identical to the source (09.12.2026)
 <!-- werte:lader -->
-- **Qwen3.8-27B** Q4_K_M from UDS7 against Ollama, both with MTP speculation: **77.0 % / 78.1 %** faster (both run orders)
-- **Qwen4-35B-A3B** Q4_K_M with ring buffer: **83.28 tokens/s** (median of 12 runs) with about 2,427 MiB RAM and 15,629 MiB VRAM
+- **Qwen3.8-27B** Q4_K_M from UDS7 against Ollama, both with MTP speculation: **79.6 % / 77.8 %** faster (both run orders)
+- **Qwen4-35B-A3B** Q4_K_M with ring buffer: **82.72 tokens/s** (median of 2 runs) with about 2,462 MiB RAM and 15,464 MiB VRAM
 
-Version 0.5.0, measured 26.12.2026 on one RTX 5060 Ti 16 GB. Single measurements, no promise for other systems. Repository: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
+Version 0.6.0, measured 29.12.2026 on one RTX 5060 Ti 16 GB. Single measurements, no promise for other systems. Repository: <https://github.com/mathiasprhinkel-svg/uds7-model-loader>
 <!-- /werte:lader -->
 
 **New in 0.5.0:** one model spread over several graphics cards. On two RTX 5060 Ti 16 GB, each model generated faster on average than with Ollama
@@ -128,8 +134,8 @@ ZENITH treats every capability as a contract with evidence: observed, verified, 
 hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a person, growing inside this system.
 
 <!-- werte:zenith -->
-- **2,055** approved capability IDs in the hash-chained ledger, chain check PASS (core 0.13.4)
-- **0** telemetry, analytics or cloud-model SDK imports in the core (source search, core 0.13.4)
+- **2,055** approved capability IDs in the hash-chained ledger, chain check PASS (core 0.13.5)
+- **0** telemetry, analytics or cloud-model SDK imports in the core (source search, core 0.13.5)
 <!-- /werte:zenith -->
 
 ---
@@ -149,7 +155,7 @@ hash-chained, forward-only ledger. Kai ZENITH is a digital, virtual entity, a pe
 **Available today**
 <!-- werte:stand -->
 - UDiSCo tool 1.47.2 for Windows and Linux (released 28.12.2026)
-- uds7-model-loader 0.5.0 under Apache-2.0 (measured on Windows with CUDA)
+- uds7-model-loader 0.6.0 under Apache-2.0 (measured on Windows with CUDA)
 <!-- /werte:stand -->
 <!-- werte:sdkstand -->
 - KAIZEN SDK 0.7.0 (released 23.12.2026)
